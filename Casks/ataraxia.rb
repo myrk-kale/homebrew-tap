@@ -1,6 +1,6 @@
 cask "ataraxia" do
-  version "0.44.0"
-  sha256 "8acc8253971bd8fffe82c7db7220179db31e2b381105d6e38b18d954b62a2bef"
+  version "0.45.0"
+  sha256 "885b64a387c172cacc829ab9c4075af1b0f25742040b78ed542067a37425fdff"
 
   url "https://github.com/myrk-kale/ataraxia/releases/download/v#{version}/ataraxia-v#{version}-universal-apple-darwin.app.tar.gz"
   name "Ataraxia"
