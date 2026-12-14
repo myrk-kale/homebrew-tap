@@ -5,14 +5,14 @@ class Ataraxia < Formula
 
   # Release archives: a universal binary on macOS, one binary per architecture on Linux.
   if OS.mac?
-    url "https://github.com/myrk-kale/ataraxia/releases/download/v0.42.1/ataraxia-v0.42.1-universal-apple-darwin.tar.gz"
-    sha256 "bca16953c2e25317b8abac1649bf77503e5dd7ed0c353d22c93f792440e4612f"
+    url "https://github.com/myrk-kale/ataraxia/releases/download/v0.43.0/ataraxia-v0.43.0-universal-apple-darwin.tar.gz"
+    sha256 "479ef63aede383218494b07f1b9e178891bd51e1026fa5af2d4ccae6c919f200"
   elsif Hardware::CPU.arm?
-    url "https://github.com/myrk-kale/ataraxia/releases/download/v0.42.1/ataraxia-v0.42.1-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "29d814fd1476309fea0bd587ce220a250536712ae878130efce933900a137c03"
+    url "https://github.com/myrk-kale/ataraxia/releases/download/v0.43.0/ataraxia-v0.43.0-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "95f383eecaf8ecec8d105b07b913510d4ff9ac2d7101d611ae4f3badbf3d889c"
   else
-    url "https://github.com/myrk-kale/ataraxia/releases/download/v0.42.1/ataraxia-v0.42.1-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "4260a1e0f028ff9b3a6e2aa1b7818c986011964632fc49352a71f50398b9ce4c"
+    url "https://github.com/myrk-kale/ataraxia/releases/download/v0.43.0/ataraxia-v0.43.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "a3bc78c71846e025ccec379d55fbc7e1d77dd9c9ba45edbaf25d79bc59f0098e"
   end
 
   def install
