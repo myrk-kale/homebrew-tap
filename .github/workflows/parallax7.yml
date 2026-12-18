@@ -8,9 +8,14 @@ permissions:
   contents: read
 jobs:
   install:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     env:
       HOMEBREW_NO_AUTO_UPDATE: 1
     steps:
+      - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f
+        with:
+          stable: true
+      - name: Verify macOS and Linux archives for Intel and ARM
+        run: brew fetch --all-platforms --formula myrk-kale/tap/parallax7
       - run: brew install myrk-kale/tap/parallax7
       - run: brew test myrk-kale/tap/parallax7
