@@ -1,28 +1,28 @@
 class Parallax7 < Formula
   desc "Local inference gateway for AI coding tools with WebAssembly extensions"
   homepage "https://github.com/myrk-kale/parallax7"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/myrk-kale/parallax7/releases/download/v0.4.0/parallax7-v0.4.0-darwin-arm64.zip"
-      sha256 "b76de9e1b8a1d3c2423d975f7c30ed1362f172de27476866fabc8c13fcdce341"
+      url "https://github.com/myrk-kale/parallax7/releases/download/v0.5.0/parallax7-v0.5.0-darwin-arm64.zip"
+      sha256 "6a4bba912581a7d5ae65a4d6b1b24d973da3e2af480593f34928da5b187eb309"
     end
     on_intel do
-      url "https://github.com/myrk-kale/parallax7/releases/download/v0.4.0/parallax7-v0.4.0-darwin-amd64.zip"
-      sha256 "8e79294bd4fb8c954f34c9370e5254ae2e402b16c1c9ed3469a68e7c9eea4f41"
+      url "https://github.com/myrk-kale/parallax7/releases/download/v0.5.0/parallax7-v0.5.0-darwin-amd64.zip"
+      sha256 "42e3afd27a37a729f2847f965e9f77007723de421a4c6066d3bf03870845300c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/myrk-kale/parallax7/releases/download/v0.4.0/parallax7-v0.4.0-linux-arm64.zip"
-      sha256 "c50b809ec8649e1765a56d9eb623226309330fa5a0d47641910872d2fd71ac1c"
+      url "https://github.com/myrk-kale/parallax7/releases/download/v0.5.0/parallax7-v0.5.0-linux-arm64.zip"
+      sha256 "3db7d8b074d4dbcfd4cbcdc847180b5d506d17a59c1a2ce6cc93d186b658b6e0"
     end
     on_intel do
-      url "https://github.com/myrk-kale/parallax7/releases/download/v0.4.0/parallax7-v0.4.0-linux-amd64.zip"
-      sha256 "55f1ae0c6db83fc937bb6e8bc9147b05ed9f274ec736b0abb7a2483a7255f7b7"
+      url "https://github.com/myrk-kale/parallax7/releases/download/v0.5.0/parallax7-v0.5.0-linux-amd64.zip"
+      sha256 "5ae60454fe67c1c1ab90e2f0b866e213250b1847bec04e02fc84edf48798d2f5"
     end
   end
 
