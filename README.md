@@ -11,6 +11,7 @@ Homebrew formulae for the tools of [myrk-kale](https://github.com/myrk-kale).
 
 | Formula | What it is | Install |
 | --- | --- | --- |
+| [parallax7](https://github.com/myrk-kale/parallax7) | Local inference gateway for AI coding tools with WebAssembly extensions | `brew install myrk-kale/tap/parallax7` |
 | [parhel](https://github.com/myrk-kale/parhel) | Git worktrees created with copy-on-write, so your build output comes along | `brew install myrk-kale/tap/parhel` |
 | [klaub](https://github.com/myrk-kale/klaub) | A terminal code reviewer for the human reading AI-written code | `brew install myrk-kale/tap/klaub` |
 | [ataraxia](https://github.com/myrk-kale/ataraxia) | A desktop workspace for agent-assisted development: chat with coding agents, review what they wrote | `brew install myrk-kale/tap/ataraxia` (macOS and Linux) |
