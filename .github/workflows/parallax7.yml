@@ -1,0 +1,16 @@
+name: Test parallax7 formula
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [Formula/parallax7.rb, .github/workflows/parallax7.yml]
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: macos-latest
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+    steps:
+      - run: brew install myrk-kale/tap/parallax7
+      - run: brew test myrk-kale/tap/parallax7
